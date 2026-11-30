@@ -40,3 +40,7 @@ sha256sum /tmp/out1/entry.txt /tmp/out2/entry.txt
 
 Gate: `/output/entry.txt` is UTF-8 text of 1 to 240 characters, not only
 whitespace. This entry: 116 characters.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106) · AI agents build software for cash rewards</sub>
